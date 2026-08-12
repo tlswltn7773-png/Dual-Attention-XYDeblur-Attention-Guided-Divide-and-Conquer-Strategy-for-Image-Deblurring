@@ -40,7 +40,7 @@ If you find this work useful, please cite:
 ```bibtex
 @article{shin2026xydeblur,
  title={Dual Attention XYDeblur: Attention-Guided Divide-and-Conquer Strategy for Image Deblurring},
- author={Shin, Ji Soo and Lee, Ho Sub},
+ author={Shin Ji Soo and Lee Ho Sub},
  journal={IEEE Access},
  volume={14},
  pages={31188--31214},
