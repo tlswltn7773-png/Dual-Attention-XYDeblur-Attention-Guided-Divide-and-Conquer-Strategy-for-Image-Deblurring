@@ -30,6 +30,7 @@ python main.py --mode="test"
 - **+1.72 dB PSNR** improvement over XYDeblur on the GoPro dataset
 - **+1.67 dB PSNR** improvement over XYDeblur on the HIDE 1 dataset
 - **+2.03 dB PSNR** improvement over XYDeblur on the HIDE 2 dataset
+  
 ![Results1](figs/results1.png)
 ![Results2](figs/results2.png)
 
